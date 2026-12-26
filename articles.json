@@ -1,0 +1,67 @@
+[
+  {
+    "id": "2026-12-26-1",
+    "headline": "リス、木の上でピザ1枚を独り占め",
+    "country": "カナダ",
+    "date": "2026年12月20日",
+    "body": "オンタリオ州のリスがピザをくわえて木に登り、枝の上で1枚まるごと食べていた。撮影者の犬はうらやましそうだったという。",
+    "comment": "眺めのいい席を確保",
+    "source_name": "Storyful",
+    "source_url": "https://video.storyful.com/record/42189",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-26-1.jpg"
+  },
+  {
+    "id": "2026-12-26-2",
+    "headline": "真っ白なパンダ、9歳まで元気に成長",
+    "country": "中国",
+    "date": "2026年12月25日報道",
+    "body": "2019年に四川省で見つかった黒模様のないパンダが、推定9歳まで野生で生きていたことが7年間のカメラ調査で分かった。",
+    "comment": "白だけでも立派にパンダ",
+    "source_name": "DongA Science",
+    "source_url": "https://dongascience.com/en/news/81412",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-26-2.jpg"
+  },
+  {
+    "id": "2026-12-26-3",
+    "headline": "南国の海に、北国の白鳥が1羽",
+    "country": "日本",
+    "date": "2026年12月24日",
+    "body": "徳之島のサンゴ礁の海にコハクチョウ1羽が浮かんでいた。島での確認は2022年10月以来で、発見者は浮き輪かと思ったという。",
+    "comment": "南国に冬の使者、到着",
+    "source_name": "奄美新聞",
+    "source_url": "https://amamishimbun.co.jp/2026/12/24/65599/",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-26-3.jpg"
+  },
+  {
+    "id": "2026-12-26-4",
+    "headline": "1億3000万年前のカメの卵に名前がついた",
+    "country": "日本",
+    "date": "2026年12月25日発表",
+    "body": "石川県の桑島化石壁のカメ卵殻化石が、日本初の新卵種として認定された。柔らかい殻の化石は陸の地層では世界初の確認だという。",
+    "comment": "名前がつくまで1億年",
+    "source_name": "白山市公式",
+    "source_url": "https://www.city.hakusan.lg.jp/bunka/bunkazai/kaseki/1019159/1019963.html",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-26-4.jpg"
+  },
+  {
+    "id": "2026-12-26-5",
+    "headline": "留守番犬、にんじん畑をほぼ収穫完了",
+    "country": "日本",
+    "date": "2026年12月25日報道",
+    "body": "留守番中の子犬が、にんじん畑のおもちゃのにんじんを2本残して全部引き抜き、周りに散らかして眠っていた。",
+    "comment": "あと2本で完全収穫",
+    "source_name": "まいどなニュース",
+    "source_url": "https://maidonanews.jp/article/17089959",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-26-5.jpg"
+  }
+]

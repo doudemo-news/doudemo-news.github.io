@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>どうでもいいニュース</title>
+<meta name="claude:search" content="毎日届く、どうでもいいけどちょっと和む世界のニュースを集めたスマホ向けページ。全件一覧や国別の絞り込み、お気に入り保存ができる。白地に黒文字のシンプルな一覧で、記事ごとに国旗と画像を添えられる。">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#141414);--ink:light-dark(#111111,#f2f2f2);--sub:light-dark(#777777,#9a9a9a);--line:light-dark(#e6e6e6,#2c2c2c);--soft:light-dark(#f4f4f2,#1f1f1f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans JP",system-ui,sans-serif;overflow-x:clip}
+main{max-width:600px;margin:0 auto;padding:28px 18px 56px}
+h1{font-size:32px;line-height:1.15;margin:0 0 6px;font-weight:700;letter-spacing:-.01em}
+.lead{color:var(--sub);margin:0 0 22px;font-size:14px}
+button,select{font:inherit;color:inherit}
+.draw{display:block;width:100%;min-height:54px;border:1.5px solid var(--ink);border-radius:10px;background:var(--ink);color:var(--bg);font-size:16px;font-weight:700;cursor:pointer}
+.draw:active{opacity:.8}
+.draw:focus-visible,.tab:focus-visible,.fav:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+#pick .card{border:1.5px solid var(--ink);border-radius:12px;padding:18px;margin-top:16px}
+.card{padding:22px 0;border-bottom:1px solid var(--line)}
+.img{display:block;width:100%;height:auto;max-height:520px;object-fit:cover;border-radius:8px;background:var(--soft);margin:14px 0 4px}
+.cap{font-size:11px;color:var(--sub);margin:0;text-align:right}
+.top{display:flex;justify-content:space-between;align-items:center;gap:10px;font-size:13px;color:var(--sub);margin-bottom:6px}
+.flag{font-size:18px;line-height:1}
+h2{font-size:20px;line-height:1.45;margin:0 0 8px;font-weight:700}
+.body{margin:0 0 10px;font-size:15px}
+.cm{font-size:14px;color:var(--sub);margin:0}
+.cm::before{content:"― "}
+.foot{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:10px;flex-wrap:wrap}
+.foot a{color:var(--ink);font-size:13px}
+.fav{min-width:44px;min-height:44px;border:0;background:transparent;font-size:20px;cursor:pointer;color:var(--line)}
+.fav[aria-pressed=true]{color:var(--ink)}
+.bar{display:flex;gap:8px;margin:8px 0 0;flex-wrap:wrap;align-items:center;border-bottom:1px solid var(--ink);padding-bottom:12px}
+.tab{min-height:40px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:transparent;cursor:pointer;font-size:14px}
+.tab[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+select{min-height:40px;font-size:16px;border-radius:8px;border:1px solid var(--line);background:transparent;padding:0 10px}
+.ig{display:flex;align-items:center;gap:12px;padding:10px 12px;margin:0 0 22px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;min-height:56px}
+.ig b{display:block;font-size:15px}.ig small{display:block;font-size:12px;color:var(--sub)}
+.av{flex:none;width:40px;height:40px;border-radius:50%;background:var(--ink);color:var(--bg);display:grid;place-items:center;font-weight:700}
+.empty{color:var(--sub);text-align:center;padding:24px 0}
+.note{color:var(--sub);font-size:12px;text-align:center;margin-top:28px}
+</style></head><body>
+<main>
+<a class="ig" href="https://www.instagram.com/doudemo_news_daily/" target="_blank" rel="noopener"><span class="av">ど</span><span><b>@doudemo_news_daily</b><small>Instagramで毎日20時に5本 ›</small></span></a>
+<h1>どうでもいいニュース</h1>
+<p class="lead">どうでもいいけど、ちょっと和む。世界の小さな話を集めています。</p>
+<div class="bar">
+<button class="tab" id="tAll" aria-pressed="true">ぜんぶ</button>
+<button class="tab" id="tFav" aria-pressed="false">お気に入り</button>
+<select id="country" aria-label="国で絞り込み"><option value="">すべての国</option></select>
+</div>
+<div id="list"><p class="empty">読み込み中…</p></div>
+<p class="note">出典リンクから元の記事を読めます</p>
+</main>
+<script>
+{
+const FLAGS={"日本":"🇯🇵","カナダ":"🇨🇦","中国":"🇨🇳","アメリカ":"🇺🇸","イギリス":"🇬🇧","韓国":"🇰🇷","台湾":"🇹🇼","フランス":"🇫🇷","ドイツ":"🇩🇪","イタリア":"🇮🇹","スペイン":"🇪🇸","オーストラリア":"🇦🇺","ニュージーランド":"🇳🇿","ブラジル":"🇧🇷","インド":"🇮🇳","タイ":"🇹🇭","オランダ":"🇳🇱","スウェーデン":"🇸🇪","ノルウェー":"🇳🇴","フィンランド":"🇫🇮","アイルランド":"🇮🇪","メキシコ":"🇲🇽","ロシア":"🇷🇺"};
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const safeUrl=u=>/^https?:\/\//i.test(u||'')?u:'';
+const $=i=>document.getElementById(i);
+let items=[],favs=[],mode='all',pickId=null;
+try{favs=JSON.parse(localStorage.getItem('dn-favs')||'[]')}catch(e){favs=[]}
+const saveFavs=()=>{try{localStorage.setItem('dn-favs',JSON.stringify(favs))}catch(e){}};
+const card=a=>{const u=safeUrl(a.source_url),on=favs.includes(a.id),im=/^[\w./-]+\.(jpe?g|png|webp)$/i.test(a.image||'')&&!a.image.includes('..')?a.image:'';return `<article class="card"><div class="top"><span>${esc(a.country)}・${esc(a.date)}</span><span class="flag" aria-label="${esc(a.country)}">${FLAGS[a.country]||'🌏'}</span></div><h2>${esc(a.headline)}</h2><p class="body">${esc(a.body)}</p><p class="cm">${esc(a.comment)}</p>${im?`<img class="img" src="${esc(im)}" alt="" loading="lazy"><p class="cap">AI生成画像</p>`:''}<div class="foot">${u?`<a href="${esc(u)}" target="_blank" rel="noopener">出典：${esc(a.source_name)}</a>`:`<span>出典：${esc(a.source_name)}</span>`}<button class="fav" data-id="${esc(a.id)}" aria-pressed="${on}" aria-label="お気に入り">♥</button></div></article>`};
+function render(){
+ const c=$('country').value;
+ let l=items.filter(a=>(!c||a.country===c)&&(mode==='all'||favs.includes(a.id)));
+ $('list').innerHTML=l.length?l.map(card).join(''):`<p class="empty">${mode==='fav'?'まだお気に入りはありません':'該当するニュースはありません'}</p>`;
+}
+$('tAll').onclick=()=>{mode='all';$('tAll').setAttribute('aria-pressed','true');$('tFav').setAttribute('aria-pressed','false');render()};
+$('tFav').onclick=()=>{mode='fav';$('tFav').setAttribute('aria-pressed','true');$('tAll').setAttribute('aria-pressed','false');render()};
+$('country').onchange=render;
+document.addEventListener('click',e=>{const b=e.target.closest('.fav');if(!b)return;const id=b.dataset.id;favs=favs.includes(id)?favs.filter(x=>x!==id):[...favs,id];saveFavs();render()});
+fetch('articles.json',{cache:'no-store'}).then(r=>r.json()).then(d=>{
+ items=(Array.isArray(d)?d:[]).filter(a=>a&&a.approved===true).sort((a,b)=>String(b.id).localeCompare(String(a.id)));
+ [...new Set(items.map(a=>a.country))].forEach(c=>{const o=document.createElement('option');o.value=c;o.textContent=c;$('country').appendChild(o)});
+ render();
+}).catch(()=>{$('list').innerHTML='<p class="empty">ニュースを読み込めませんでした</p>'});
+}
+</script>
+</body></html>
