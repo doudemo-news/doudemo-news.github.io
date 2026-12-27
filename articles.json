@@ -63,5 +63,70 @@
     "confidence": "確認済み",
     "approved": true,
     "image": "img/2026-12-26-5.jpg"
+  },
+  {
+    "id": "2026-12-27-1",
+    "headline": "ペンギンが初詣の練習を始める",
+    "country": "日本",
+    "date": "2026年12月26日",
+    "body": "福井の水族館でフンボルトペンギンが列を作り、特設の鳥居をくぐる初詣の流れを確認した。",
+    "comment": "本番もこの調子で",
+    "source_name": "47NEWS（福井新聞）",
+    "source_url": "https://www.47news.jp/15441518.html",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-27-1.jpg"
+  },
+  {
+    "id": "2026-12-27-2",
+    "headline": "ウマからヒツジへ干支が交代する",
+    "country": "日本",
+    "date": "2026年12月26日",
+    "body": "香川の動物園でポニーのパインからヒツジの雷へ、来年の干支へ向けたすきが手渡された。",
+    "comment": "引き継ぎ完了です",
+    "source_name": "朝日新聞",
+    "source_url": "https://www.asahi.com/articles/ASVDV3S5NVDVPLXB005M.html?iref=ogimage_rek",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-27-2.jpg"
+  },
+  {
+    "id": "2026-12-27-3",
+    "headline": "雪遊びの犬が「犬寿司」になる",
+    "country": "日本",
+    "date": "2026年12月19日投稿・12月22日報道",
+    "body": "雪ではしゃいだダックスフントの短い脚に雪玉がびっしり付き、握り寿司みたいだと1700万回以上見られた。",
+    "comment": "冬限定の一貫です",
+    "source_name": "自由時報",
+    "source_url": "https://news.ltn.com.tw/news/novelty/breakingnews/5680778",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-27-3.jpg"
+  },
+  {
+    "id": "2026-12-27-4",
+    "headline": "お父さんが犬専用の坂道に",
+    "country": "韓国",
+    "date": "2026年12月27日報道",
+    "body": "ビションフリーゼのレモンが前足で合図すると、お父さんがソファにもたれて体を坂にし、登り降りさせる。",
+    "comment": "自動坂道モードです",
+    "source_name": "Global Economic Times",
+    "source_url": "https://www.globaleconomictimes.kr/amp/1065584072876339",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-27-4.jpg"
+  },
+  {
+    "id": "2026-12-27-5",
+    "headline": "あごひげにヤドリギ詰めてギネス世界記録",
+    "country": "アメリカ",
+    "date": "2026年12月5日達成・12月16日公表",
+    "body": "アイダホの男性があごひげにヤドリギ3.16kgを入れてギネス世界記録になった。",
+    "comment": "顔が引っ張られそう",
+    "source_name": "Guinness World Records",
+    "source_url": "https://www.guinnessworldrecords.com/world-records/780536-most-bunches-of-mistletoe-in-a-beard.html",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-27-5.jpg"
   }
 ]
