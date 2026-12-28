@@ -128,5 +128,70 @@
     "confidence": "確認済み",
     "approved": true,
     "image": "img/2026-12-27-5.jpg"
+  },
+  {
+    "id": "2026-12-28-1",
+    "headline": "クオッカがテントのジッパーを開ける",
+    "country": "オーストラリア",
+    "date": "2026年12月24〜25日夜・12月27日報道",
+    "body": "キャンプ客が戻ると食料を物色中。翌夜に張り込むと、ジッパーを開けて鼻から入ってくる様子が撮れ、動画は180万回再生を超える。",
+    "comment": "チーズは渡さない、らしい",
+    "source_name": "Everything Perth",
+    "source_url": "https://www.everythingperth.com/articles/youre-not-getting-my-christmas-cheese-quokka-caught-unzipping-a-tent-on-rottnest",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-28-1.jpg"
+  },
+  {
+    "id": "2026-12-28-2",
+    "headline": "鷹マスコットがファンの頭に降り立つ",
+    "country": "アメリカ",
+    "date": "2026年12月25日",
+    "body": "試合前に飛ぶ本物の鷹が、飼育員の元へ戻りそびれて観客のニット帽に着地。そのまま階段を降りる観客の頭の上でじっとしている。",
+    "comment": "帽子があってよかった",
+    "source_name": "People",
+    "source_url": "https://people.com/seattle-seahawks-live-hawk-mascot-taima-lands-on-fans-head-before-game-against-rams-12417291",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-28-2.jpg"
+  },
+  {
+    "id": "2026-12-28-3",
+    "headline": "鍋いっぱいのアイスで鍋が使えなくなる",
+    "country": "日本",
+    "date": "2026年12月27日報道",
+    "body": "子どもの頃の夢をかなえて行平鍋いっぱいのバニラアイスを作るも、食べきるまで蕎麦も素麺も茹でられなくなり15万いいねが集まる。",
+    "comment": "夢のような悩み",
+    "source_name": "まいどなニュース",
+    "source_url": "https://topics.smt.docomo.ne.jp/article/maidonanews/trend/maidonanews-17167218",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-28-3.jpg"
+  },
+  {
+    "id": "2026-12-28-4",
+    "headline": "猫がラジコントラックで公園を巡る",
+    "country": "インド",
+    "date": "2026年12月27日投稿・12月28日報道",
+    "body": "公園で、綿のベッドを敷いたミニトレーラーに猫がちょこんと座り、ラジコントラックに引かれて悠々と散歩する姿が話題になる。",
+    "comment": "運転手付きの散歩",
+    "source_name": "Free Press Journal",
+    "source_url": "https://www.freepressjournal.in/amp/viral/watch-cat-enjoys-ride-on-rc-truck-at-bengalurus-cubbon-park-viral-video-leaves-internet-amused",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-28-4.jpg"
+  },
+  {
+    "id": "2026-12-28-5",
+    "headline": "エランドの赤ちゃんがイブに生まれる",
+    "country": "日本",
+    "date": "2026年12月24日",
+    "body": "和歌山のアドベンチャーワールドで、ウシ科最大級のエランドのオスの赤ちゃんが誕生。体重28.3kgで、母乳を元気に飲んでいる。",
+    "comment": "生まれたてで28kg",
+    "source_name": "産経ニュース",
+    "source_url": "https://www.sankei.com/pressrelease/prtimes/QNZUO3NP25PDJJRSMZAULSYALQ/",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-28-5.jpg"
   }
 ]
