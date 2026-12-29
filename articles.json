@@ -193,5 +193,70 @@
     "confidence": "確認済み",
     "approved": true,
     "image": "img/2026-12-28-5.jpg"
+  },
+  {
+    "id": "2026-12-29-1",
+    "headline": "警察に抱っこされる柴犬、翌日お迎えが来る",
+    "country": "日本",
+    "date": "2026年12月24〜25日",
+    "body": "東京・中野坂上で迷子の柴犬が警察官に抱っこされて保護され、翌日、中学生くらいの男の子がジャーキーとリードを持って迎えに来る。",
+    "comment": "おやつ付きお迎えは強い",
+    "source_name": "厳選ニュースまとめ",
+    "source_url": "https://www.slangeigo.com/archives/63686252.html",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-29-1.jpg"
+  },
+  {
+    "id": "2026-12-29-2",
+    "headline": "信号待ちでゾウが給水車のフタを開けて水を飲む",
+    "country": "インド",
+    "date": "2026年12月22日",
+    "body": "カルナータカ州でトラックに乗ったゾウが、信号待ちで隣の給水車のフタを鼻で開けて水を飲み、閉められてももう一度飲みにいく。",
+    "comment": "赤信号は給水タイム",
+    "source_name": "Gulf News",
+    "source_url": "https://gulfnews.com/world/asia/india/watch-thirsty-elephant-opens-water-tanker-at-traffic-light-1.500795962",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-29-2.jpg"
+  },
+  {
+    "id": "2026-12-29-3",
+    "headline": "公園で猫がラジコントラックに乗って散歩する",
+    "country": "インド",
+    "date": "2026年12月27日",
+    "body": "ベンガルールの公園で、猫がラジコントラックにつないだ小さなトレーラーに座って、周りを見ながらゆっくり運ばれて散歩する。",
+    "comment": "歩かない散歩、完成形",
+    "source_name": "Asianet Newsable",
+    "source_url": "https://newsable.asianetnews.com/amp/karnataka-news/bengaluru-viral-video-cubbon-park-has-a-new-attraction-cat-enjoys-joyride-on-rc-truck-watch-articleshow-m1y75rk",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-29-3.jpg"
+  },
+  {
+    "id": "2026-12-29-4",
+    "headline": "保護犬たちが自分でクリスマスのおもちゃを選ぶ",
+    "country": "アメリカ",
+    "date": "2026年12月25日",
+    "body": "ワイオミング州の保護施設で、寄付されたおもちゃの山から保護犬たちが1匹ずつ歩いて行き、くんくん選んで気に入ったものをくわえて帰る。",
+    "comment": "真剣に選ぶ姿が買い物上手",
+    "source_name": "BHappyNews",
+    "source_url": "https://bhappynews.com/story/wyoming-riverton-shelter-dogs-pick-christmas-toys-paws-2026",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-29-4.jpg"
+  },
+  {
+    "id": "2026-12-29-5",
+    "headline": "パンダの明浜、20歳の誕生日をファンが祝う",
+    "country": "中国",
+    "date": "2026年12月23日",
+    "body": "和歌山生まれのパンダ明浜が柳州市動物園で20歳になり、竹や果物の特製ケーキが置かれ、日本と中国のファンが集まって祝う。",
+    "comment": "国を越える推し活ケーキ",
+    "source_name": "一帯一路ニュースネットワーク（人民網日本語版）",
+    "source_url": "https://jp.brnn.com/n3/2026/1224/c416163-20532786.html",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-29-5.jpg"
   }
 ]
