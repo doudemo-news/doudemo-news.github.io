@@ -258,5 +258,70 @@
     "confidence": "確認済み",
     "approved": true,
     "image": "img/2026-12-29-5.jpg"
+  },
+  {
+    "id": "2026-12-30-1",
+    "headline": "動かない鳥、久々の日光で笑う",
+    "country": "日本",
+    "date": "2026年12月29日",
+    "body": "松江フォーゲルパークのハシビロコウ「フドウ」が久しぶりの日差しに羽を大きく広げ、笑っているように見える姿が話題になる",
+    "comment": "そりゃ笑うわ、久々の晴れ",
+    "source_name": "ハフポスト日本版（Yahoo!ニュース）",
+    "source_url": "https://news.yahoo.co.jp/articles/f226cd79cf70ec67f72e500c59924e7df7042e15",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-30-1.jpg"
+  },
+  {
+    "id": "2026-12-30-2",
+    "headline": "市長、保護猫の里親探したら自分になる",
+    "country": "日本",
+    "date": "2026年12月25日",
+    "body": "総社市の片岡聡一市長が里親を募集した生後4か月のシャム猫が市長に甘え続け、結局市長が引き取り「総くん」と名付け、初めてのクリスマスを一緒に過ごす",
+    "comment": "マッチング相手は鏡の中にいた",
+    "source_name": "スポーツ報知（Yahoo!ニュース）",
+    "source_url": "https://news.yahoo.co.jp/articles/9ee31e9fdb57fb0a11242b6ded584e7e389b0bda",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-30-2.jpg"
+  },
+  {
+    "id": "2026-12-30-3",
+    "headline": "うま年からひつじ年へ、だじゃれで引き継ぐ",
+    "country": "日本",
+    "date": "2026年12月29日",
+    "body": "北九州市・到津の森公園で干支の引き継ぎ式。うま年代表とひつじ年代表が「ウマーく」「前途羊羊」「メェ〜っちゃいい年」とだじゃれでバトンを渡す",
+    "comment": "だじゃれの完成度が高い",
+    "source_name": "NHKニュース",
+    "source_url": "https://news.web.nhk/newsweb/na/nd-20261229de99287",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-30-3.jpg"
+  },
+  {
+    "id": "2026-12-30-4",
+    "headline": "壁と壁の間に挟まった犬、救出される",
+    "country": "ブラジル",
+    "date": "2026年12月25日",
+    "body": "クリスマスに家の壁と壁の狭い隙間に挟まった犬を消防隊が壁に穴を開けて救出。けがはなく、ごほうびのドッグフードを食べる",
+    "comment": "出られてよかった、ほんとに",
+    "source_name": "WVLT（CNN）",
+    "source_url": "https://www.wvlt.tv/2026/12/29/dog-rescued-after-spending-christmas-day-stuck-between-2-walls/",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-30-4.jpg"
+  },
+  {
+    "id": "2026-12-30-5",
+    "headline": "トラックから落ちた子ブタ、助けられる",
+    "country": "アメリカ",
+    "date": "2026年12月23日",
+    "body": "カンザスシティ近郊で家畜トラックから落ちた子ブタ「イブ」を通りかかった家族が保護し、クリスマスイブに保護団体へ。擦り傷はあるが回復に向かう",
+    "comment": "イブちゃん、名前まで完璧",
+    "source_name": "Fremont Post（KRDO／CNN Newsource）",
+    "source_url": "https://fremontpost.com/stories/watch-piglet-rescued-after-falling-from-livestock-trailer-gets-second-chance-at-life,2390203",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-30-5.jpg"
   }
 ]
