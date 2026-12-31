@@ -323,5 +323,70 @@
     "confidence": "確認済み",
     "approved": true,
     "image": "img/2026-12-30-5.jpg"
+  },
+  {
+    "id": "2026-12-31-1",
+    "headline": "ペンギン、大掃除の邪魔をする",
+    "country": "日本",
+    "date": "2026年12月30日",
+    "body": "長崎ペンギン水族館の年末大掃除で、スタッフが高圧洗浄機を持ってくるとペンギンが遊んでもらおうと足元をつつき、コードにいたずらする",
+    "comment": "手伝う気はさらさらない",
+    "source_name": "長崎新聞",
+    "source_url": "https://www.nagasaki-np.co.jp/kijis/?kijiid=787b082f5ab746dbb1bbd2dfaee5a03c",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-31-1.jpg"
+  },
+  {
+    "id": "2026-12-31-2",
+    "headline": "歯医者の支払いはポケモンカードで",
+    "country": "メキシコ",
+    "date": "2026年12月1日",
+    "body": "プエブラの歯科医がカードを市場価格の8割で換算し治療費に充当。抜歯や詰め物で実際に使われる",
+    "comment": "ピカチュウで歯が治る時代",
+    "source_name": "New York Post",
+    "source_url": "https://nypost.com/2026/12/26/world-news/mexican-dentist-accepts-pokemon-cards-as-payment-for-tooth-extractions-fillings/",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-31-2.jpg"
+  },
+  {
+    "id": "2026-12-31-3",
+    "headline": "脱走サル、切り株の上で座って見つかる",
+    "country": "アメリカ",
+    "date": "2026年12月25日",
+    "body": "囲いから森へ逃げた小さなサルを消防とドローン捜索隊が捜し、切り株に座っているところを発見。無事に飼い主へ",
+    "comment": "逃走の終点は特等席",
+    "source_name": "UPI",
+    "source_url": "https://trendopotamus.com/2026/12/29/175",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-31-3.jpg"
+  },
+  {
+    "id": "2026-12-31-4",
+    "headline": "雪の中で少女が野良犬にごはんを配る",
+    "country": "インド",
+    "date": "2026年12月30日",
+    "body": "大雪のカシミールで少女が野良犬に餌をあげる動画が拡散",
+    "comment": "雪の日こそごはんを忘れず",
+    "source_name": "News18",
+    "source_url": "https://www.news18.com/viral/amid-kashmir-snowfall-little-girls-kind-gesture-towards-stray-dogs-wins-internets-hearts-ws-lt-10489954.html",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-31-4.jpg"
+  },
+  {
+    "id": "2026-12-31-5",
+    "headline": "アシカの赤ちゃん、駐車場を散歩する",
+    "country": "アメリカ",
+    "date": "2026年12月29日",
+    "body": "カリフォルニア州ベンチュラの駐車場を早朝に歩いていたアシカの赤ちゃんを、警察官が犬用リードと小さなジャケットで誘導し、無事に浜辺へ帰す",
+    "comment": "帰り道は警察官がご案内",
+    "source_name": "UPI",
+    "source_url": "https://take.news/news/d50b39be8e20-look-sea-lion-pup-found-exploring-california-parking-lot-in-early-morn/",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2026-12-31-5.jpg"
   }
 ]
