@@ -388,5 +388,70 @@
     "confidence": "確認済み",
     "approved": true,
     "image": "img/2026-12-31-5.jpg"
+  },
+  {
+    "id": "2027-01-01-1",
+    "headline": "羊が扉からあふれ出す",
+    "country": "日本",
+    "date": "2026年12月31日",
+    "body": "六甲山牧場が大みそかに公開した動画で、羊が扉から次々と駆け出し15万いいね。公式は「みーーーーんな羊」と回答",
+    "comment": "みーーーーんな羊",
+    "source_name": "英会話学習ラボ",
+    "source_url": "https://eikaiwagakushu.com/buzz-original/rokko-sheep-year-2027-english/",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2027-01-01-1.jpg"
+  },
+  {
+    "id": "2027-01-01-2",
+    "headline": "鳥が鮮魚ケースでエビをくわえて飛ぶ",
+    "country": "アメリカ",
+    "date": "2026年12月28日",
+    "body": "テキサス州フリスコのスーパーで鳥が鮮魚ケースに入り、エビを選んでくわえて飛び去る。動画が拡散する",
+    "comment": "お会計はツケで",
+    "source_name": "Parade",
+    "source_url": "https://parade.com/news/bird-breaks-into-texas-grocery-stores-seafood-display-to-steal-a-shrimp",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2027-01-01-2.jpg"
+  },
+  {
+    "id": "2027-01-01-3",
+    "headline": "ゾウがキャンプ場で昼ごはんを食べる",
+    "country": "タイ",
+    "date": "2026年12月31日",
+    "body": "カオヤイ国立公園で5トン超の野生ゾウがキャンプ場に入り、観光客の食事を鼻で食べる。レンジャーが森へ誘導",
+    "comment": "相席はお断りできず",
+    "source_name": "Chiang Rai Times",
+    "source_url": "https://www.chiangraitimes.com/thailand-news/elephant-raids-campsite/",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2027-01-01-3.jpg"
+  },
+  {
+    "id": "2027-01-01-4",
+    "headline": "2階建ての家が空港に流れ着く",
+    "country": "アメリカ",
+    "date": "2026年12月28日",
+    "body": "嵐で流された2階建てハウスボートが約800m漂い、ボストン・ローガン空港の滑走路脇に着く。空港は「こんな着陸は初めて」",
+    "comment": "着陸許可は出ていない",
+    "source_name": "People",
+    "source_url": "https://people.com/2-story-houseboat-washes-ashore-at-boston-airport-12431473",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2027-01-01-4.jpg"
+  },
+  {
+    "id": "2027-01-01-5",
+    "headline": "コビトカバの赤ちゃん、名前を募集中",
+    "country": "アメリカ",
+    "date": "2026年12月29日",
+    "body": "バージニアの動物園で生まれたコビトカバの男の子が公開デビュー。今は「ポピーの弟」と呼ばれ、名前を一般募集する",
+    "comment": "今はまだ「ポピーの弟」",
+    "source_name": "USA TODAY",
+    "source_url": "https://www.usatoday.com/story/pets-animals/wildlife/2026/12/29/baby-hippo-name-poppy-richmond-zoo/93411556007/",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2027-01-01-5.jpg"
   }
 ]
