@@ -453,5 +453,70 @@
     "confidence": "確認済み",
     "approved": true,
     "image": "img/2027-01-01-5.jpg"
+  },
+  {
+    "id": "2027-01-02-1",
+    "headline": "サル5匹、駅でお菓子を開けて食べる",
+    "country": "インド",
+    "date": "2027年1月1日",
+    "body": "アヨーディヤー駅で少年5人のお菓子をサル5匹が1袋ずつ奪い、逃げずに目の前で開けて食べる",
+    "comment": "目の前で食べるのが一番効く",
+    "source_name": "Asianet Newsable",
+    "source_url": "https://newsable.asianetnews.com/amp/india/ayodhya-viral-video-5-monkeys-snatch-snacks-from-boys-at-station-open-them-start-eating-watch-articleshow-3oe5rvg",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2027-01-02-1.jpg"
+  },
+  {
+    "id": "2027-01-02-2",
+    "headline": "ゾウが鼻で「未」を書く",
+    "country": "日本",
+    "date": "2027年1月2日",
+    "body": "宮崎の動物園でアジアゾウのみどりが1か月練習し、鼻で干支の「未」を書き上げ200人超から拍手を受ける",
+    "comment": "練習1か月、本番一発",
+    "source_name": "FNNプライムオンライン",
+    "source_url": "https://www.fnn.jp/articles/-/1181857",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2027-01-02-2.jpg"
+  },
+  {
+    "id": "2027-01-02-3",
+    "headline": "犬が1人でバスに乗り、家まで送られる",
+    "country": "アメリカ",
+    "date": "2026年12月18日",
+    "body": "保護犬ナラがバス停からバスで隣の州へ。乗客が飼い主に連絡し、運転手が家の前まで送り届ける",
+    "comment": "初乗りでドアツードア",
+    "source_name": "Gorilla Gazette（原報道 WFMZ）",
+    "source_url": "https://gorillagazette.co.uk/stories/phillipsburg-new-jersey-nala-dog-solo-bus-ride-easton/",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2027-01-02-3.jpg"
+  },
+  {
+    "id": "2027-01-02-4",
+    "headline": "チーターが元日に赤ちゃん5頭を産む",
+    "country": "インド",
+    "date": "2027年1月1日",
+    "body": "クノ国立公園で7歳のチーター、ヴィーラが元日に5頭を産み、インドのチーターは68頭になる",
+    "comment": "元日から5頭分の賑わい",
+    "source_name": "Press Information Bureau",
+    "source_url": "https://pib.gov.in/PressReleasePage.aspx?PRID=2358273",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2027-01-02-4.jpg"
+  },
+  {
+    "id": "2027-01-02-5",
+    "headline": "カンガルーの赤ちゃん3頭が袋から顔を出す",
+    "country": "日本",
+    "date": "2026年12月30日",
+    "body": "埼玉の動物園でオオカンガルーの赤ちゃん3頭が母の袋から顔を出す。顔を出した日が「誕生日」になる",
+    "comment": "誕生日は顔出しの日",
+    "source_name": "Minima",
+    "source_url": "https://minima.pet/articles/20261231-news-saitama-kangaroo-baby",
+    "confidence": "確認済み",
+    "approved": true,
+    "image": "img/2027-01-02-5.jpg"
   }
 ]
